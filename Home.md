@@ -1,9 +1,9 @@
 ###Welcome to the Education-notebook-wiki.io wiki!
 
-# [1. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/1.etapp)
-# [2. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/2.etapp)
-# [3. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/3.etapp)
-# [4. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/4.etapp)
-# [5. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/5.etapp)
-# [6. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/6.etapp)
+# [1. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/HTML5)
+# [2. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/CSS3)
+# [3. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/Bootstrap)
+# [4. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/Javascript)
+# [5. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/Learning stuff)
+# [6. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/Github)
 # [7. etapp](https://github.com/Vladislp/Education-notebook-wiki.io/wiki/home)
